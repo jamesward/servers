@@ -1,0 +1,42 @@
+id: prosto-vpn
+name: Prosto VPN
+category: productivity
+description: Read-only remote MCP server for Prosto VPN with server countries, Happ setup guides and plan details from prostoi.net
+long_description: Prosto VPN is a subscription for the Happ app. This hosted MCP server lets
+  AI assistants answer questions about Prosto VPN with current data from prostoi.net, including
+  server countries, step-by-step Happ setup guides for phone, computer, TV and routers, and plan
+  and trial details. All tools are read-only, the server asks for no personal data and needs no
+  authentication. Answers are in Russian. Operator is PROSTO VPN LTD (Republic of Seychelles).
+maintainer:
+  name: PROSTO VPN LTD
+  github: kirillgalevan-png
+  website: prostoi.net/ai
+authentication:
+  type: none
+  provider: none
+  instructions: No authentication required. Add https://mcp.prostoi.net/mcp as a remote (Streamable HTTP) MCP server.
+endpoints:
+  production: https://mcp.prostoi.net/mcp
+capabilities:
+- id: plans_and_trial
+  name: Plans and trial
+  description: Plan prices in rubles for each term, traffic, device limit and trial conditions
+- id: servers
+  name: Server countries
+  description: Server countries and cities, servers for mobile networks and auto-select
+- id: guides_search
+  name: Setup guides
+  description: Search Prosto VPN guides for Happ setup on phone, computer, TV and router, and common errors
+- id: router_lead
+  name: Router
+  description: Router with Prosto VPN preinstalled, bundles, sales status and request link
+tags:
+- vpn
+- happ
+- guides
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-06T00:00:00Z'
+  security_audit: false
+featured: false
