@@ -1,0 +1,60 @@
+id: io-threads-iot-mcp
+name: io threads iot checks
+category: ai-ml
+description: PASS, FAIL or ABSTAIN checks for AI training data, checkpoints, release gates and agent runs, with the evidence behind each verdict.
+long_description: >-
+  Checks for AI training and agent work. Before training: leakage, duplicates, label quality,
+  group coverage and personal data on rows sent inline. During training: one checkpoint against
+  its history (95% interval, significance of the change, stall signal, cost per point). Before
+  release: go/no-go against written thresholds and a baseline. Agent setups: which arm is doing
+  best on a task from counts of finished runs. Traces: OpenTelemetry GenAI spans summarised per
+  model and operation. Every call returns PASS, FAIL or ABSTAIN with the evidence; ABSTAIN means
+  the evidence can't decide and is never a pass. Also an open feed of Kaggle and Hugging Face
+  leaderboards. Listing tools and the benchmarks feed need no key.
+maintainer:
+  name: io threads
+  github: io-threads
+  website: https://io-threads.com
+authentication:
+  type: api-key
+  provider: io threads
+  instructions: 'Make a key at https://io-threads.com/app.html and send it as "Authorization: Bearer iot_...". Check tools need an API plan (https://io-threads.com/join.html). Docs at https://io-threads.com/api.html.'
+endpoints:
+  production: https://api.io-threads.com/functions/v1/iot/v1/mcp
+capabilities:
+- id: iot_pretrain_checks
+  name: Before training
+  description: Leakage, duplicates, label quality, group coverage and personal data on rows sent inline.
+- id: iot_intratrain_checkpoint
+  name: During training
+  description: One checkpoint against its history; 95% interval, significance, stall signal, cost per point.
+- id: iot_forwardtrain_gates
+  name: Before release
+  description: Go/no-go on a release candidate against written thresholds and a baseline.
+- id: iot_agent_scores
+  name: Agent setups
+  description: Which agent setup is doing best on one task, from counts of finished runs.
+- id: iot_otel_traces
+  name: Traces
+  description: OpenTelemetry GenAI spans; success, latency, tokens and cost per model and operation.
+- id: iot_benchmarks
+  name: Find benchmarks
+  description: Open leaderboards from Kaggle and Hugging Face, polled every 6 hours. No key needed.
+- id: iot_receipts_check
+  name: Check receipts
+  description: Check signed answers you already hold against the keys the API publishes.
+- id: iot_plans
+  name: Plan limits
+  description: Call limits per plan. No key needed.
+tags:
+- ai-ml
+- evaluation
+- training-data
+- model-release
+- benchmarks
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-21T19:30:00Z'
+featured: false
