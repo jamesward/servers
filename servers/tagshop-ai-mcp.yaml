@@ -1,0 +1,52 @@
+id: tagshop-ai-mcp
+name: Tagshop AI
+category: ai-ml
+description: Generate AI images, videos, talking-avatar videos and voiceovers with your
+  Tagshop AI account
+long_description: Official remote MCP server for Tagshop AI, an AI image and video generation
+  platform for marketers, e-commerce brands and agencies. From Claude, ChatGPT, Cursor
+  or any MCP client you can create text-to-image and image-to-image product visuals,
+  text-to-video and image-to-video clips, talking-avatar videos with 360+ stock avatars,
+  and multilingual voiceovers. It offers 27+ AI models, shows the credit cost before
+  every generation, tracks job status and lets you browse past assets. Docs at https://tagshop.ai/ai-mcp
+maintainer:
+  name: Tagshop AI
+  github: Tagshop-Team
+  website: tagshop.ai
+authentication:
+  type: oauth2
+  provider: tagshop
+  instructions: Add https://tagshop.ai/mcp to your MCP client. On first connect the client
+    registers automatically (OAuth 2.0 dynamic client registration with PKCE) and opens
+    tagshop.ai, where you sign in with your Tagshop AI account. No API keys are needed.
+endpoints:
+  production: https://tagshop.ai/mcp
+capabilities:
+- id: image.generate
+  name: Generate Images
+  description: Text-to-image and image-to-image generation
+- id: video.generate
+  name: Generate Videos
+  description: Text-to-video, image-to-video and video-to-video generation
+- id: avatar.video
+  name: Avatar Videos
+  description: Talking-avatar videos with 360+ stock avatars
+- id: audio.voiceover
+  name: Voiceovers
+  description: Multilingual AI voiceovers
+- id: cost.estimate
+  name: Estimate Cost
+  description: Credit cost estimate before each generation
+- id: assets.list
+  name: Browse Assets
+  description: List previously generated assets and check job status
+tags:
+- ai-ml
+- image-generation
+- video-generation
+- ai-avatars
+- voiceover
+- mcp
+- remote
+verification:
+  status: pending
